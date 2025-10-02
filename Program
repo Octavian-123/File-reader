@@ -1,0 +1,13 @@
+def readFile(filePath):
+    file = open(filePath, "r")
+    content = file.read()
+    return content
+
+def main():
+    filePath = "H:\Python programs\modules\country.txt"
+    print(readFile(filePath))
+
+
+if (__name__ == "__main__"):
+
+    main()
